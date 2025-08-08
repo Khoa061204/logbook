@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">UnitConverter</string>
+    <string name="equals_sign">=</string>
+    <string-array name="length_units">
+        <item>Metre</item>
+        <item>Mile</item>
+        <item>Kilometer</item>
+        <item>Centimeter</item>
+        <item>Millimeter</item>
+    </string-array>
+</resources>
